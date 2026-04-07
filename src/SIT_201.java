@@ -16,14 +16,17 @@ public class SIT_201 {
         stack.push(92);
         stack.push(23);
 
+        System.out.println("Input: "+stack);
         sort(stack);
+        System.out.println("Output: "+stack);
+
     }
     static void sort(Stack<Integer> stack)
     {
 
         Stack<Integer> tempStack = new Stack();
         //loop run until the original stack becomes empty
-        while (stack.isEmpty()) {
+        while (!stack.isEmpty()) {
             //pop the top element from the original stack and store it in the
             //variable temp
 
@@ -38,6 +41,10 @@ public class SIT_201 {
             }
             tempStack.push(temp);
 
+        }
+
+        while(!tempStack.isEmpty()){
+            stack.push(tempStack.pop());
         }
 
     }
