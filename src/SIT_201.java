@@ -22,7 +22,7 @@ public class SIT_201 {
     {
 
         Stack<Integer> tempStack = new Stack();
-        //loop run until the original stack becomes emtpy
+        //loop run until the original stack becomes empty
         while (stack.isEmpty()) {
             //pop the top element from the original stack and store it in the
             //variable temp
